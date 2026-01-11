@@ -7,4 +7,4 @@ if [[ -z "$SNIKKET_DOMAIN" ]]; then
 	exit 1;
 fi
 
-exec docker exec -it snikket create-invite $@
+exec docker exec -it snikket create-invite "$@"
